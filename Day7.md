@@ -1,0 +1,4 @@
+#prompt
+
+" Write 10 functional test cases for the HP Laptop Product Details Page, focusing on real-time daily market price updates. Verify that the product price is updated correctly whenever the market price changes. Check whether the updated price is displayed accurately on the product details page,
+ Include scenarios such as price changes, old price display, discount updates, price refresh, invalid price values and price consistency,Present all 10 test cases in a clear table format with the following columns: Test ID, Test Scenario, Actual Result and Expected Result, you Acts as a senior  QA Engineer at a Amazon company ."

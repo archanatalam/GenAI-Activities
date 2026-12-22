@@ -1,0 +1,11 @@
+#compare the test cases for previous task and now test cases in the AcademyBugs.com , compare
+both the test cases write prompt ?
+I have written test cases for the Myntra Product Details Page and AcademyBugs.com Login and Checkout pages.
+Compare both sets of test cases. Identify the similarities and differences. Explain which test scenarios are common and which are different.
+Also, find any missing test cases and suggest improvements.
+Present the comparison in a simple table, Acts as a Senior QA Engineer with 5 years experience , working at flipkrat company.
+
+
+  Final PROMPT:
+"Act as a Senior QA Engineer with 5 years of experience at Flipkart. Compare my Myntra and AcademyBugs test cases. Find the similarities, differences, missing test cases, and suggest improvements,
+represent the comparison in a table format."

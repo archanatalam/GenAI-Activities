@@ -1,0 +1,5 @@
+weak                                   strong 
+"Give test data"                      "Give 10 indian mobile numbers 5 valid , 5 invalid (9 didgits , letters ,+91 missing..) Table : value   | valid | 
+"Find bugs in this text"              "On AcademyBugs.com, there is an error on the T-shirt product page. Please fix that defect.
+"Summarize the bug"                   "	Summarize the bug by explaining the issue, expected result and actual result."
+"Is this answer correct?"             "Check whether this answer is correct. Explain any mistakes and provide the corrected answer."
